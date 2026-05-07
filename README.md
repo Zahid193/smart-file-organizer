@@ -1,5 +1,9 @@
 # 📂 Smart File Organizer (Python CLI Automation Tool)
 
+## 📸 Demo
+
+![Demo](screenshot.png)
+
 A powerful and automated file organization tool built with Python.
 This project intelligently sorts files into categorized folders (Images, Documents, Videos, Audio, Archives, Others) based on file extensions.
 
@@ -164,7 +168,3 @@ If you found this project useful:
 
 ✅ Active
 🚀 Continuously improving
-
-## 📸 Demo
-
-![Demo](screenshot.png)
