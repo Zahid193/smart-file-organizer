@@ -164,3 +164,7 @@ If you found this project useful:
 
 ✅ Active
 🚀 Continuously improving
+
+## 📸 Demo
+
+![Demo](screenshot.png)
